@@ -48,3 +48,22 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 @media (max-width:640px){
   .hero h1{font-size:32px} nav a{margin-left:12px;font-size:14px} header.top img{height:42px}
 }
+/* jogos */
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.game{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.game:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(15,42,82,.12)}
+.cover{height:170px;display:flex;align-items:center;justify-content:center;gap:10px;position:relative}
+.cover b{position:absolute;bottom:12px;left:16px;color:#fff;font-size:15px;letter-spacing:.08em;text-transform:uppercase;opacity:.85}
+.cover-el{background:radial-gradient(circle at 30% 20%,#3a2a6b 0%,#14112b 70%)}
+.cover-el .el{width:58px;height:58px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px;color:#fff;background:rgba(255,80,190,.18);border:2px solid #ff5cc4;box-shadow:0 0 18px rgba(255,92,196,.55)}
+.cover-el .el:nth-child(2){border-color:#6fe3ff;background:rgba(111,227,255,.15);box-shadow:0 0 18px rgba(111,227,255,.5)}
+.cover-el .el:nth-child(3){border-color:#b88cff;background:rgba(184,140,255,.15);box-shadow:0 0 18px rgba(184,140,255,.5)}
+.cover-mem{background:linear-gradient(135deg,#7fd8a6 0%,#57b6e8 100%)}
+.cover-mem .card-m{width:56px;height:74px;border-radius:9px;background:#fff;color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+.cover-mem .card-m.up{background:#ffd34d;transform:translateY(-8px) rotate(-4deg)}
+.gbody{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.gbody h3{margin:0;color:var(--navy);font-size:20px}
+.gbody .meta{font-size:13px;color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin:2px 0 8px}
+.gbody p{margin:0 0 14px;color:var(--muted);font-size:15.5px;flex:1}
+.play{font-weight:700;color:var(--blue)}
+.game:hover .play{color:var(--green)}

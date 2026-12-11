@@ -1,0 +1,169 @@
+{
+  "projeto": "Mapa da Feira",
+  "regioes_piloto": [
+    "Riacho Fundo II",
+    "Recanto das Emas",
+    "Samambaia Norte",
+    "Samambaia Sul",
+    "Águas Claras",
+    "SIA / CEASA"
+  ],
+  "categorias_genericas": [
+    "Hortifruti",
+    "Orgânicos",
+    "Pastel e Lanches",
+    "Queijos e Frios",
+    "Açougue e Peixaria",
+    "Roupas e Calçados",
+    "Artesanato",
+    "Variedades e Serviços"
+  ],
+  "feiras": [
+    {
+      "id": "rf2-permanente",
+      "nome": "Feira Permanente do Riacho Fundo II",
+      "tipo": "Permanente",
+      "bairro_ra": "Riacho Fundo II",
+      "endereco": "QN 10, Conjunto 04, Lotes 04 a 06 — Riacho Fundo II, Brasília - DF",
+      "dias_horarios": "Terça a domingo (diurno; autorização GDF permite extensão até 22h conforme decisão local)",
+      "categorias": [
+        "Hortifruti",
+        "Pastel e Lanches",
+        "Açougue e Peixaria",
+        "Roupas e Calçados",
+        "Variedades e Serviços"
+      ],
+      "barracas_destaque": [],
+      "latitude": -15.9002,
+      "longitude": -48.0505,
+      "status_dados": "Endereço e coordenadas aproximadas confirmadas em fontes oficiais do GDF."
+    },
+    {
+      "id": "recanto-permanente",
+      "nome": "Feira Permanente do Recanto das Emas",
+      "tipo": "Permanente",
+      "bairro_ra": "Recanto das Emas",
+      "endereco": "Avenida Recanto das Emas, Área Especial nº 01, Centro Urbano — Recanto das Emas, DF",
+      "dias_horarios": "Terça a domingo (convencional até 17h/18h; autorização GDF permite extensão até 22h)",
+      "categorias": [
+        "Hortifruti",
+        "Pastel e Lanches",
+        "Queijos e Frios",
+        "Roupas e Calçados",
+        "Variedades e Serviços"
+      ],
+      "barracas_destaque": [],
+      "latitude": -15.90255,
+      "longitude": -48.06078,
+      "status_dados": "Endereço oficial confirmado; coordenadas aproximadas do centro urbano."
+    },
+    {
+      "id": "recanto-feira-secreta",
+      "nome": "Feira Secreta do Recanto das Emas",
+      "tipo": "Noturna",
+      "bairro_ra": "Recanto das Emas",
+      "endereco": "Quadra 104 — Recanto das Emas, DF",
+      "dias_horarios": "Sábados (noturna — confirmar horário atual com a comunidade)",
+      "categorias": [
+        "Pastel e Lanches",
+        "Artesanato",
+        "Roupas e Calçados",
+        "Variedades e Serviços"
+      ],
+      "barracas_destaque": [],
+      "latitude": null,
+      "longitude": null,
+      "status_dados": "Identificada em matéria jornalística; coordenadas e horário atual a confirmar."
+    },
+    {
+      "id": "samambaia-norte-202",
+      "nome": "Feira Permanente de Samambaia Norte (QN 202)",
+      "tipo": "Permanente",
+      "bairro_ra": "Samambaia Norte",
+      "endereco": "Quadra QN 202, Área Especial (Centro Urbano) — Samambaia Norte, DF",
+      "dias_horarios": "Terça a domingo, das 8h às 18h (autorização GDF permite extensão até 22h)",
+      "categorias": [
+        "Hortifruti",
+        "Pastel e Lanches",
+        "Queijos e Frios",
+        "Açougue e Peixaria",
+        "Roupas e Calçados",
+        "Variedades e Serviços"
+      ],
+      "barracas_destaque": [],
+      "latitude": -15.8778,
+      "longitude": -48.0835,
+      "status_dados": "Endereço oficial e coordenadas aproximadas da QN 202 confirmadas."
+    },
+    {
+      "id": "samambaia-sul-210",
+      "nome": "Feira Permanente de Samambaia Sul (QN 210)",
+      "tipo": "Permanente",
+      "bairro_ra": "Samambaia Sul",
+      "endereco": "QN 210 (próximo à Av. Roriz e Metrô Samambaia Sul) — Samambaia Sul, DF",
+      "dias_horarios": "Terça a domingo, das 8h às 18h",
+      "categorias": [
+        "Hortifruti",
+        "Pastel e Lanches",
+        "Queijos e Frios",
+        "Roupas e Calçados",
+        "Variedades e Serviços"
+      ],
+      "barracas_destaque": [],
+      "latitude": -15.8921,
+      "longitude": -48.0932,
+      "status_dados": "Endereço e coordenadas aproximadas da QN 210 confirmadas."
+    },
+    {
+      "id": "samambaia-sul-313",
+      "nome": "Feira Livre da QN 313",
+      "tipo": "Livre",
+      "bairro_ra": "Samambaia Sul",
+      "endereco": "Quadra QN 313 — Samambaia Sul, DF",
+      "dias_horarios": "Fins de semana (confirmar horários locais com a comunidade)",
+      "categorias": [
+        "Hortifruti",
+        "Pastel e Lanches",
+        "Variedades e Serviços"
+      ],
+      "barracas_destaque": [],
+      "latitude": null,
+      "longitude": null,
+      "status_dados": "Ponto de feira livre local identificado; coordenadas e horário exato a confirmar."
+    },
+    {
+      "id": "aguas-claras-organica",
+      "nome": "Feira Orgânica de Águas Claras",
+      "tipo": "Orgânica",
+      "bairro_ra": "Águas Claras",
+      "endereco": "Av. Sibipiruna / praças centrais — Águas Claras, DF (referência regional próxima)",
+      "dias_horarios": "Sábado e domingo, das 7h às 13h",
+      "categorias": [
+        "Orgânicos",
+        "Hortifruti",
+        "Queijos e Frios"
+      ],
+      "barracas_destaque": [],
+      "latitude": -15.8397,
+      "longitude": -48.0267,
+      "status_dados": "Referência regional para busca de orgânicos; confirmar ponto exato da barraca/praça."
+    },
+    {
+      "id": "ceasa-mercado-organico",
+      "nome": "Mercado Orgânico e Agricultura Familiar (CEASA-DF)",
+      "tipo": "Orgânica",
+      "bairro_ra": "SIA / CEASA",
+      "endereco": "SIA Trecho 10, Lote 5 — Brasília, DF (referência de abastecimento do DF)",
+      "dias_horarios": "Seg a sex: 6h às 12h | Sábados (MAF/Varejão): 4h30 às 15h",
+      "categorias": [
+        "Orgânicos",
+        "Hortifruti",
+        "Queijos e Frios"
+      ],
+      "barracas_destaque": [],
+      "latitude": -15.8069,
+      "longitude": -47.9498,
+      "status_dados": "Endereço e horários oficiais da CEASA-DF."
+    }
+  ]
+}

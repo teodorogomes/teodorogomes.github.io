@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Linha 1: A (avião branco), B (sol preto) -->
+  <rect x="0" y="0" width="60" height="60" fill="#153B6B"/>
+  <path d="M30 9 L33.5 22 L50 32 L50 36 L33.5 31.5 L33.5 44 L40 49 L40 52 L30 49.5 L20 52 L20 49 L26.5 44 L26.5 31.5 L10 36 L10 32 L26.5 22 Z" fill="#FFFFFF"/>
+
+  <rect x="60" y="0" width="60" height="60" fill="#153B6B"/>
+  <circle cx="90" cy="30" r="9.5" fill="#111317"/>
+  <g fill="#111317">
+    <polygon points="90,9 92.8,17.5 87.2,17.5"/>
+    <polygon points="90,51 92.8,42.5 87.2,42.5"/>
+    <polygon points="69,30 77.5,27.2 77.5,32.8"/>
+    <polygon points="111,30 102.5,27.2 102.5,32.8"/>
+    <polygon points="75,15 82.5,19.5 79.5,22.5"/>
+    <polygon points="105,45 97.5,40.5 100.5,37.5"/>
+    <polygon points="105,15 97.5,19.5 100.5,22.5"/>
+    <polygon points="75,45 82.5,40.5 79.5,37.5"/>
+  </g>
+
+  <!-- Linha 2: B (sol preto), C (lua crescente branca) -->
+  <rect x="0" y="60" width="60" height="60" fill="#153B6B"/>
+  <circle cx="30" cy="90" r="9.5" fill="#111317"/>
+  <g fill="#111317">
+    <polygon points="30,69 32.8,77.5 27.2,77.5"/>
+    <polygon points="30,111 32.8,102.5 27.2,102.5"/>
+    <polygon points="9,90 17.5,87.2 17.5,92.8"/>
+    <polygon points="51,90 42.5,87.2 42.5,92.8"/>
+    <polygon points="15,75 22.5,79.5 19.5,82.5"/>
+    <polygon points="45,105 37.5,100.5 40.5,97.5"/>
+    <polygon points="45,75 37.5,79.5 40.5,82.5"/>
+    <polygon points="15,105 22.5,100.5 19.5,97.5"/>
+  </g>
+
+  <rect x="60" y="60" width="60" height="60" fill="#153B6B"/>
+  <path d="M97 73.75 A17 17 0 1 0 97 106.25 A16.5 16.5 0 1 1 97 73.75 Z" fill="#FFFFFF"/>
+</svg>

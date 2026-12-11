@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#153B6B" />
+  <title>Mapa da Feira — Brasília e DF</title>
+  <link rel="manifest" href="mapadafeira/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="mapadafeira/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="mapadafeira/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+          <div class="header-top-row">
+            <div class="brand">
+              <span class="brand-badge">DF • Piloto</span>
+              <h1>Mapa da Feira</h1>
+              <p class="subtitle">Feiras livres, orgânicas e permanentes do DF.</p>
+            </div>
+
+            <!-- Propaganda pequena no canto superior direito -->
+            <div id="top-right-ad" class="top-right-ad" aria-label="Anúncio patrocinado"></div>
+          </div>
+
+          <!-- Ação principal: GPS -->
+          <div class="gps-box">
+            <button id="btn-near-me" class="btn-primary" type="button">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+              Uma feira perto de mim
+            </button>
+
+            <div class="sim-controls" aria-label="Testar localização simulada">
+              <span class="sim-label">Testar:</span>
+              <button type="button" class="btn-link" data-sim="-15.9010,-48.0490,Riacho Fundo II">Riacho Fundo II</button>
+              <span aria-hidden="true">•</span>
+              <button type="button" class="btn-link" data-sim="-15.9035,-48.0620,Recanto das Emas">Recanto das Emas</button>
+              <span aria-hidden="true">•</span>
+              <button type="button" class="btn-link" data-sim="-15.8778,-48.0835,Samambaia Norte">Samambaia Norte</button>
+              <span aria-hidden="true">•</span>
+              <button type="button" class="btn-link" data-sim="-15.8921,-48.0932,Samambaia Sul">Samambaia Sul</button>
+            </div>
+
+            <p id="gps-status" class="gps-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </header>
+
+      <main class="container main-content">
+        <div class="phone-body-grid">
+          <div class="main-column">
+            <!-- Destaque da feira mais próxima -->
+            <section id="closest-section" class="closest-section hidden" aria-live="polite">
+              <div class="section-label">Mais perto de você</div>
+              <div id="closest-card"></div>
+            </section>
+
+            <!-- Filtros e Busca -->
+            <section class="filters-panel" aria-label="Filtros de busca">
+              <div class="search-row">
+                <label for="search-input" class="sr-only">Buscar por feira ou produto</label>
+                <input
+                  id="search-input"
+                  type="search"
+                  placeholder="Buscar feira ou produto..."
+                  autocomplete="off"
+                />
+              </div>
+
+              <div class="select-row">
+                <div class="field">
+                  <label for="ra-filter">Bairro / RA</label>
+                  <select id="ra-filter">
+                    <option value="todas">Todas as regiões</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="type-filter">Tipo de feira</label>
+                  <select id="type-filter">
+                    <option value="todos">Todos os tipos</option>
+                    <option value="Livre">Livre</option>
+                    <option value="Noturna">Noturna</option>
+                    <option value="Orgânica">Orgânica</option>
+                    <option value="Permanente">Permanente</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="chips-block">
+                <span class="chips-title">O que você procura?</span>
+                <div id="category-chips" class="chips-list" role="group" aria-label="Categorias de produtos"></div>
+              </div>
+            </section>
+
+            <!-- Lista de Resultados -->
+            <section class="results-section">
+              <div class="results-header">
+                <h2 id="results-title">Feiras</h2>
+                <span id="results-count" class="results-count">0 feiras</span>
+              </div>
+              <div id="feiras-list" class="feiras-grid"></div>
+            </section>
+          </div>
+
+          <!-- Banner vertical lateral estático (sticky) -->
+          <aside id="side-sticky-ad" class="side-ad-rail" aria-label="Banner vertical patrocinado"></aside>
+        </div>
+      </main>
+
+      <footer class="site-footer container">
+        <p>Protótipo móvel • Dados piloto DF</p>
+      </footer>
+
+  <!-- Modal de Detalhes / Prévia do Anúncio -->
+  <div id="detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button id="modal-close" class="modal-close" type="button" aria-label="Fechar detalhes">&times;</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="mapadafeira/app.js"></script>
+</body>
+</html>
